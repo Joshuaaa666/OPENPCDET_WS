@@ -1,0 +1,31 @@
+# OpenPCDet编译产物
+*.so
+*.pyd
+build/
+dist/
+*.egg-info/
+cmake-build-debug/
+
+# Python缓存
+__pycache__/
+*.py[cod]
+*.class
+
+# ROS编译产物
+devel/
+build/
+install/
+.catkin_workspace
+*.log
+
+# 临时文件
+*.swp
+*.tmp
+.DS_Store
+.env
+.venv
+venv/
+ENV/
+
+# Git无关文件
+.gitignore~
